@@ -1,0 +1,16 @@
+{
+  "name": "blink-chat-backend",
+  "version": "1.0.0",
+  "description": "Backend SSE para Blink Chat com fila de duas mensagens",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
